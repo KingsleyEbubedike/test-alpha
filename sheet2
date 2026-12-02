@@ -1,0 +1,58 @@
+Short list. After the push works, only **3 things left**.
+
+---
+
+## 1. The non-git checklist (do now, 5 min)
+
+- Laptop charging + charger in bag
+- **Test your backup data** — turn off main data, connect to second SIM/hotspot, confirm internet works
+- Student ID in bag, or register number in your phone notes
+
+That's the rest of the notice. Done.
+
+---
+
+## 2. One git command you don't know yet: `clone`
+
+If the lecturer gives you a repo to start from (very likely), you don't `init` — you **clone**.
+
+```
+git clone https://github.com/them/their-repo.git
+cd their-repo
+```
+
+That downloads their files to your laptop. Then you work in it, then the 3 commands as usual.
+
+**You already know clone's cousin — push.** Clone = download. Push = upload.
+
+---
+
+## 3. If they say "push to **your branch**"
+
+You did this today on `main`. A branch is just a named copy. To make your own:
+
+```
+git checkout -b myname
+```
+
+Then the same 3 commands, but push names the branch:
+
+```
+git add .
+git commit -m "done"
+git push -u origin myname
+```
+
+Only difference: `main` becomes your branch name.
+
+---
+
+## That's everything
+
+| Situation                 | What you do                                                 |
+| ------------------------- | ----------------------------------------------------------- |
+| Files already in a folder | `git add .` → `git commit -m "x"` → `git push`              |
+| They give you a repo      | `git clone <url>` → `cd folder` → 3 commands                |
+| They say "your branch"    | `git checkout -b yourname` → 3 commands, push to `yourname` |
+
+Do item **1** (backup data + charger + ID) right now. Then you're 100% ready.
