@@ -1,0 +1,61 @@
+Cool. Breathe. The notice is **logistics + tooling only**. Nothing academic. Here's the whole thing, short.
+
+## Do this now — 15 minutes total
+
+**1. Laptop + charger**
+Plug in. Confirm it charges. Pack the charger. Done.
+
+**2. VS Code**
+Open it. Open a terminal inside it (`Ctrl + ~`). If a terminal appears, done.
+
+**3. Git Bash**
+Open Git Bash. Type:
+```
+git --version
+```
+See a version number → done. If not, install Git now.
+
+**4. GitHub login from command line**
+In Git Bash:
+```
+git config --global user.name "Your Name"
+git config --global user.email "you@email.com"
+```
+Then do one real test push to any repo you have (or make one):
+```
+cd Desktop
+mkdir pushtest && cd pushtest
+git init
+echo hi > a.txt
+git add .
+git commit -m "test"
+git branch -M main
+git remote add origin <your-repo-url>
+git push -u origin main
+```
+If that push succeeds → done. If it asks for password and fails, use a **Personal Access Token** from GitHub (Settings → Developer settings → Tokens) as the password. Fix this now, not later.
+
+**5. Know your branch name**
+Whatever branch they tell you to push to — write it down. If it's your own repo, `main` is fine.
+
+**6. Two ISPs**
+Primary = your main data. Backup = second SIM / hotspot / MiFi. Turn off primary, confirm backup connects. That's it — don't overthink it.
+
+**7. ID**
+Student ID in your bag, or your attendance register number written on your phone notes.
+
+---
+
+## The only rule from the notice
+Late submissions from network or tech issues **won't be excused**. So the entire prep is: **prove everything works once, before you walk in.** That's what steps 3–4 are for.
+
+---
+
+## Pack list before you leave
+- Laptop (charged)
+- Charger
+- Phone with data + backup SIM/hotspot
+- Student ID
+- Your branch name + GitHub password/PAT noted somewhere you can reach
+
+That's the test. Go do steps 1–4 now and you're set. Tell me which step breaks and I'll fix just that one.
